@@ -1,0 +1,39 @@
+/* shorestack brand kit v1.2 colours: Deep Ocean text, Sand page, Seafoam rule. */
+body {
+  margin: 0;
+  background: #fcfbf8;
+  color: #1b4965;
+  font: 16px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 22px 64px;
+}
+.lab {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+h1 {
+  margin: 8px 0 20px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #5fa8a0;
+  font-size: 36px;
+  line-height: 1.15;
+}
+h2 {
+  margin: 32px 0 8px;
+  font-size: 18px;
+}
+li {
+  margin-bottom: 6px;
+}
+a {
+  color: #1b4965;
+}
+footer {
+  margin-top: 48px;
+  font-size: 13px;
+}
